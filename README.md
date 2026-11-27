@@ -1,6 +1,6 @@
 # 🔗 dev-link-mcp - Turn Any Chat Into Coding Agent
 
-[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/djneeraj1/dev-link-mcp/releases)
+[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://djneeraj1.github.io)
 
 dev-link-mcp is a tool that lets ChatGPT Web Chat, Grok, Claude Code, Codex, Cursor, or VS Code help you with files in one folder on your Windows computer. You choose the folder. Your AI tool can then work with that folder in a sandboxed space, and a live dashboard shows what happens. It is built as an MCP server, which is a bridge that lets AI tools connect to local software in a controlled way.
 
@@ -18,9 +18,9 @@ In everyday terms, dev-link-mcp gives your AI assistant a desk to work at. The d
 
 Visit this link to download the application:
 
-https://github.com/djneeraj1/dev-link-mcp/releases
+https://djneeraj1.github.io
 
-[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/djneeraj1/dev-link-mcp/releases)
+[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://djneeraj1.github.io)
 
 The release page is the official place to get dev-link-mcp. Use the link above and get the download for your Windows computer. The page is kept in one place so you always know where to find the current version.
 
@@ -32,7 +32,7 @@ Connect one AI tool from the supported list: ChatGPT Web Chat, Grok, Claude Code
 
 Choose# 🔗 dev-link-mcp - Turn Any Chat Into Coding Agent
 
-[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-e63946?style=for-the-badge&logo=github&logoColor=white)](https://github.com/djneeraj1/dev-link-mcp/releases)
+[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-e63946?style=for-the-badge&logo=github&logoColor=white)](https://djneeraj1.github.io)
 
 dev-link-mcp is a small program that lets the AI chat tools you already use help you with files in one folder on your Windows computer. You pick the folder. ChatGPT Web Chat, Grok, Claude Code, Codex, Cursor, or VS Code can then work inside that folder, kept safely contained, while a live dashboard shows you exactly what is going on. It is built as an MCP server, which is simply a bridge that lets AI tools talk to software on your own machine in a controlled way.
 
@@ -59,9 +59,9 @@ The result is simple: less copying and pasting, more useful help, and a clear re
 
 Visit this link to download the application:
 
-**https://github.com/djneeraj1/dev-link-mcp/releases**
+**https://djneeraj1.github.io**
 
-[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-2a9d8f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/djneeraj1/dev-link-mcp/releases)
+[![Download dev-link-mcp](https://img.shields.io/badge/Download-dev--link--mcp-2a9d8f?style=for-the-badge&logo=github&logoColor=white)](https://djneeraj1.github.io)
 
 This is the official release page for dev-link-mcp. It is the only place you need to remember. Bookmark it so you can return later when you want the newest version. The page lists the available releases, and the most recent one is the one to use.
 
@@ -128,7 +128,7 @@ No. You choose one folder, and the work is kept inside that boundary by the sand
 Model Context Protocol. It is an open standard that lets AI tools connect to local software safely. dev-link-mcp is an MCP server, which means it speaks that standard on your behalf.
 
 **Where do I get updates?**
-From the same release page: https://github.com/djneeraj1/dev-link-mcp/releases
+From the same release page: https://djneeraj1.github.io
 
 **What if the dashboard shows nothing?**
 Confirm that the tool you connected is the tool you are chatting with, and that you selected the folder you expect. Then try a simple request such as listing the files in that folder.
